@@ -69,6 +69,7 @@ export function Header(){
     if(event.shiftKey&&document.activeElement===first){event.preventDefault();last?.focus();}
     else if(!event.shiftKey&&document.activeElement===last){event.preventDefault();first?.focus();}
   }
+  if(pathname.startsWith('/documentation'))return null;
   return <header className="site-header"><div className="header-inner">
     <Link href="/" className="brand" title="Hoàng Duy home"><span className="brand-wordmark"><em>H</em>oàng <em>D</em>uy</span></Link>
     <nav aria-label="Main navigation" className="desktop-nav">
