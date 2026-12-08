@@ -90,10 +90,10 @@ const demoBom=[{designator:'U1',quantity:1,description:'Example microcontroller'
 
 export function FeatureTabs({ board }: { board: Board }) {
   const id = useId();
-  const tabs = ['Key Features', 'Block Diagram', 'Stackup', 'Preview', 'BOM'];
+  const tabs = board.slug === 'esp32-devkit' ? ['Key Features', 'Block Diagram', 'Stackup', 'BOM'] : ['Key Features', 'Block Diagram', 'Stackup', 'Preview', 'BOM'];
   const [active, setActive] = useState(0);
   const [previewVisited,setPreviewVisited]=useState(false);
-  function selectTab(index:number){setActive(index);if(index===3)setPreviewVisited(true);}
+  function selectTab(index:number){setActive(index);if(tabs[index]==='Preview')setPreviewVisited(true);}
   const buttons = useRef<(HTMLButtonElement | null)[]>([]);
   function keyboard(event: KeyboardEvent<HTMLButtonElement>, index: number) {
     const next = event.key === 'ArrowRight' ? (index + 1) % tabs.length : event.key === 'ArrowLeft' ? (index - 1 + tabs.length) % tabs.length : event.key === 'Home' ? 0 : event.key === 'End' ? tabs.length - 1 : undefined;

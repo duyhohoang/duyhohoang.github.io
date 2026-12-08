@@ -46,10 +46,6 @@
       "src": "/assets/projects/personal/esp32-devkit/ibom.html",
       "title": "IoT Node and Gateway · MP1 Interactive BOM"
     },
-    "pcbSource": {
-      "src": "/assets/projects/personal/esp32-devkit/MP1.kicad_pcb",
-      "title": "IoT Node and Gateway · MP1"
-    },
     "overview": [
       {
         "text": "A single integrated board combining an ESP32 microcontroller (Wi-Fi/Bluetooth), a long-range LoRa module, a battery-backed Real-Time Clock (RTC), an I2C interface with selectable 3.3V or 5V levels, two relay channels for controlling AC/DC electrical devices, and a microSD card slot for data logging."
